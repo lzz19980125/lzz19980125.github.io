@@ -161,7 +161,16 @@
       {% endif %}
       {% if author.xiaohongshu %}
       <li><a href="{{ author.xiaohongshu }}"><img src="{{ '/images/xiaohongshu.svg' | prepend: base_path }}" alt="" aria-hidden="true" style="width: 20px; height: 20px; margin-right: 0.55em; vertical-align: -0.32em;">小红书</a></li>
-      {% endif %}      
+      {% endif %}   
+      {% if author.ains %}
+      <li>
+        <a href="{{ author.ains }}" target="_blank" rel="noopener noreferrer">
+          <img src="{{ '/images/ains.png' | prepend: base_path }}"
+               alt="" aria-hidden="true"
+               style="width: 20px; height: 20px; object-fit: contain; margin-right: 0.55em; vertical-align: -0.32em;">AINS Lab
+        </a>
+      </li>
+      {% endif %}
     </ul>
   </div>
 </div>
