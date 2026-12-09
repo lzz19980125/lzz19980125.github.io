@@ -39,6 +39,8 @@ author_profile: true
 
 -  **[IEEE TASE '26]** Shoufu Liu, Haibing Li, Rongshun Juan, **<u>Zezhong Li</u>,** Yang Li, Shuaikun Shi, and Zhongke Gao, “**Distributional Reinforcement Learning for Reliable UUV Navigation in Complex Underwater Environments**,” IEEE Transactions on Automation Science and Engineering (IEEE TASE), 2026, Under Review.
 
+-  **[KBS '26]** Shuaikun Shi, Haibing Li, Shoufu Liu, Rongshun Juan, **<u>Zezhong Li</u>,** Chongzhang Wang, Qi Wang, and Zhong-Ke Gao, “**Reinforcement Learning-Based Obstacle Avoidance and Navigation Algorithm for UAV Power Line Inspection**,” Knowledge-Based Systems (KBS), 2026. Under Review.
+
 -  **[IEEE IOTJ '26]** Shoufu Liu, Haibing Li, Rongshun Juan, Man Luo, **<u>Zezhong Li</u>,** Shuaikun Shi, Zhong-Ke Gao, “**UUV Path Following Control Based on Distributional Reinforcement Learning**,” IEEE Internet of Things Journal (IOTJ), 2026, Revise.
 
 -  **[OE '26]** Junkang Chen, Tao Yang, Rongshun Juan, Man Luo, **<u>Zezhong Li</u>,** Qi Wang, and Zhong-Ke Gao, “**Three-dimensional path planning for underwater glider using safe reinforcement learning**,” Ocean Engineering (OE), 2026, ([**link**](https://www.sciencedirect.com/science/article/pii/S0029801826008310)).
