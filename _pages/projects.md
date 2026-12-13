@@ -175,3 +175,51 @@ redirect_from:
 
 <hr style="border: 0; border-top: 1px solid rgba(128,128,128, 0.2); margin: 40px 0;">
 
+<!-- JT3D Project -->
+<style>
+#jt3d-project { --jt-link:#2358c4; --jt-tint:#eff5ff; --jt-line:#cbdcf6; --jt-venue:#00756d; display:flex; flex-wrap:wrap; align-items:center; gap:30px; margin:0 0 44px; scroll-margin-top:6rem; }
+html[data-theme="dark"] #jt3d-project { --jt-link:#acd1ff; --jt-tint:#203653; --jt-line:#4d709c; --jt-venue:#89e2d3; }
+#jt3d-project .jt-art { flex:1 1 410px; min-width:0; }
+#jt3d-project .jt-art a { border:0; background:none; text-decoration:none; }
+#jt3d-project .jt-text { flex:1 1 425px; min-width:0; }
+#jt3d-project img { display:block; box-sizing:border-box; width:100%; height:auto; margin:0; border:1px solid rgba(128,128,128,.2); border-radius:8px; box-shadow:0 5px 15px rgba(21,45,84,.12); }
+#jt3d-project h3 { margin:6px 0 14px; font-size:1.4rem; line-height:1.3; font-weight:800; letter-spacing:-.014em; }
+#jt3d-project .jt-venue { color:var(--jt-venue); font-weight:700; font-size:.82rem; letter-spacing:.08em; text-transform:uppercase; }
+#jt3d-project .jt-actions { display:flex; gap:10px; flex-wrap:wrap; margin:0 0 20px; }
+#jt3d-project .jt-actions a { display:inline-block; padding:6px 12px; border-radius:5px; border:1px solid var(--jt-line); background:var(--jt-tint); color:var(--jt-link); font-weight:650; font-size:.89rem; text-decoration:none; }
+#jt3d-project .jt-actions a:hover, #jt3d-project .jt-actions a:focus-visible { text-decoration:underline; text-underline-offset:3px; }
+#jt3d-project p { margin:0 0 13px; font-size:.95rem; line-height:1.6; }
+#jt3d-project p:last-child { margin-bottom:0; }
+#jt3d-project .jt-caption { font-size:.82rem; line-height:1.55; opacity:.91; margin-top:12px; }
+@media (max-width:880px) {
+  #jt3d-project { gap:20px; scroll-margin-top:9rem; }
+  #jt3d-project .jt-art, #jt3d-project .jt-text { flex-basis:100%; }
+  #jt3d-project .jt-art { max-width:600px; margin-inline:auto; }
+  #jt3d-project h3 { font-size:1.27rem; }
+}
+</style>
+
+<div id="jt3d-project" role="region" aria-labelledby="jt3d-heading">
+  <div class="jt-art">
+    <a href="https://lzz19980125.github.io/JT3D/#demo" style="display:block;" aria-label="JT3D joint segmentation example">
+      <img width="840" height="698" src="/images/jt3d-overview.svg" alt="Three shared change points in a synthetic tensor and the instance-specific correlation matrices for segment 2">
+    </a>
+    <p class="jt-caption"><strong>Joint segmentation of a synthetic tensor.</strong> In the second segment [73, 156), the correlation between the first two variables is 0.96 in A, 0.95 in B and −0.84 in C.</p>
+  </div>
+  <div class="jt-text">
+    <div class="jt-venue">Neurocomputing &nbsp;·&nbsp; 2026</div>
+    <h3 id="jt3d-heading">JT3D: Joint Temporal Segmentation for Common Pattern Discovery in 3D Tensor Time Series via Segmented Gaussian Modeling and Information-Gain</h3>
+    <div class="jt-actions">
+      <a href="https://lzz19980125.github.io/JT3D/" hreflang="en">English Website</a>
+      <a href="https://lzz19980125.github.io/JT3D/zh.html" lang="zh-CN" hreflang="zh-CN">中文网站</a>
+      <a href="https://doi.org/10.1016/j.neucom.2026.133453">Paper ↗</a>
+    </div>
+    <p><strong>JT3D</strong> identifies shared change points in third-order tensor time series. A segmented Gaussian model assigns a common temporal partition to all instances and estimates a separate mean vector and covariance matrix for each instance within each segment.</p>
+    <p>JT3D combines <strong>greedy search and local refinement</strong> to estimate change-point locations. An <strong>information gain criterion</strong> determines the number of change points. The resulting partition permits direct comparisons of mean vectors and correlation matrices across instances.</p>
+    <p>The evaluation covers 22 real-world datasets. Across 14 CMU MoCap sequences, JT3D achieved the highest mean tolerance-based F1 score (<strong>0.9484</strong>) and the lowest mean normalized MAE (<strong>0.00991</strong>) among eight methods.</p>
+  </div>
+</div>
+<!-- JT3D Project End -->
+
+<hr style="border: 0; border-top: 1px solid rgba(128,128,128, 0.2); margin: 40px 0;">
+
