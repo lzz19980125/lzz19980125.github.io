@@ -10,6 +10,25 @@ redirect_from:
 
 <hr style="border: 0; border-top: 1px solid rgba(128,128,128, 0.2); margin: 20px 0 40px 0;">
 
+<style>
+.project-journal { color:#00756d; font-weight:700; font-size:.82rem; letter-spacing:.08em; text-transform:uppercase; }
+html[data-theme="dark"] .project-journal { color:#89e2d3; }
+#madde-nda-venue { margin-bottom:6px; }
+.project-actions { display:flex; flex-wrap:wrap; gap:10px 15px; margin:0 0 25px; }
+.project-actions a, .project-actions a:visited {
+  display:inline-block; background:rgba(0,123,255,.1); color:#007bff;
+  padding:6px 12px; border:1px solid rgba(0,123,255,.2); border-radius:4px;
+  text-decoration:none; font-weight:bold; font-size:.9rem; line-height:1.5; white-space:nowrap;
+  transition:background-color .2s, border-color .2s;
+}
+.project-actions a:hover, .project-actions a:focus-visible { background:rgba(0,123,255,.16); color:#007bff; border-color:rgba(0,123,255,.45); text-decoration:none; }
+.project-actions a:focus-visible { outline:2px solid #007bff; outline-offset:3px; }
+@media (max-width:440px) {
+  .project-actions { gap:6px; }
+  .project-actions a, .project-actions a:visited { padding:6px 7px; font-size:.82rem; }
+}
+</style>
+
 <!-- 项目卡片容器 -->
 
 <div style="display: flex; flex-wrap: wrap; gap: 30px; margin-bottom: 50px; align-items: flex-start;">
@@ -67,25 +86,19 @@ redirect_from:
 
 
     <!-- 标题 -->
+    <div id="madde-nda-venue" class="project-journal">Ocean Engineering &nbsp;·&nbsp; 2026</div>
     <h3 style="margin-top: 0; margin-bottom: 15px; font-size: 1.4rem; line-height: 1.3; font-weight: 800;">
       MadDE-NDA: Collision-Free Time-Optimal Planning of Underwater Gliders in Time-Varying Currents via Adaptive <strong>N</strong>iching <strong>D</strong>ual-<strong>A</strong>rchive Differential Evolution
     </h3>
 
 <!-- 按钮容器：使用 display: flex 让内部元素水平排列，gap 控制间距 -->
 
-<div style="margin-bottom: 25px; display: flex; gap: 15px;">
-
-
-  <a href="https://rapid-route.github.io/" style="display: inline-block; background: rgba(0, 123, 255, 0.1); color: #007bff; padding: 6px 12px; border-radius: 4px; text-decoration: none; font-weight: bold; border: 1px solid rgba(0, 123, 255, 0.2); transition: all 0.3s; font-size: 0.9rem;">
-    [Website & Video]
-  </a>
-
-  <a href="https://rapid-route.github.io/index_cn.html" style="display: inline-block; background: rgba(0, 123, 255, 0.1); color: #007bff; padding: 6px 12px; border-radius: 4px; text-decoration: none; font-weight: bold; border: 1px solid rgba(0, 123, 255, 0.2); transition: all 0.3s; font-size: 0.9rem;">
-    [中文网站 & 视频]
-  </a>
-
-</div>
-
+    <div class="project-actions" role="group" aria-label="MadDE-NDA links">
+      <a href="https://rapid-route.github.io/" hreflang="en">[English Website]</a>
+      <a href="https://rapid-route.github.io/index_cn.html" lang="zh-CN" hreflang="zh-CN">[中文网站]</a>
+      <a href="https://doi.org/10.1016/j.oceaneng.2026.127215">[Paper]</a>
+    </div>
+    
     <!-- 详细摘要 (扩充版) -->
     <div style="font-size: 0.95rem; line-height: 1.6; opacity: 0.9; text-align: justify; margin-bottom: 20px;">
       <p style="margin-bottom: 15px;">
@@ -144,13 +157,9 @@ redirect_from:
     </h3>
 
 
-    <div style="margin-bottom: 25px; display: flex; gap: 15px; flex-wrap: wrap;">
-      <a href="https://lzz19980125.github.io/cargo-forge3d/" style="display: inline-block; background: rgba(0, 123, 255, 0.1); color: #007bff; padding: 6px 12px; border-radius: 4px; text-decoration: none; font-weight: bold; border: 1px solid rgba(0, 123, 255, 0.2); transition: all 0.3s; font-size: 0.9rem;">
-        [English Website]
-      </a>
-      <a href="https://lzz19980125.github.io/cargo-forge3d/zh.html" style="display: inline-block; background: rgba(0, 123, 255, 0.1); color: #007bff; padding: 6px 12px; border-radius: 4px; text-decoration: none; font-weight: bold; border: 1px solid rgba(0, 123, 255, 0.2); transition: all 0.3s; font-size: 0.9rem;">
-        [中文网站]
-      </a>
+    <div class="project-actions" role="group" aria-label="CargoForge3D links">
+      <a href="https://lzz19980125.github.io/cargo-forge3d/" hreflang="en">[English Website]</a>
+      <a href="https://lzz19980125.github.io/cargo-forge3d/zh.html" lang="zh-CN" hreflang="zh-CN">[中文网站]</a>
     </div>
     
     <div style="font-size: 0.95rem; line-height: 1.6; opacity: 0.9; text-align: justify; margin-bottom: 20px;">
@@ -177,17 +186,14 @@ redirect_from:
 
 <!-- JT3D Project -->
 <style>
-#jt3d-project { --jt-link:#2358c4; --jt-tint:#eff5ff; --jt-line:#cbdcf6; --jt-venue:#00756d; display:flex; flex-wrap:wrap; align-items:center; gap:30px; margin:0 0 44px; scroll-margin-top:6rem; }
-html[data-theme="dark"] #jt3d-project { --jt-link:#acd1ff; --jt-tint:#203653; --jt-line:#4d709c; --jt-venue:#89e2d3; }
+#jt3d-project { display:flex; flex-wrap:wrap; align-items:center; gap:30px; margin:0 0 44px; scroll-margin-top:6rem; }
 #jt3d-project .jt-art { flex:1 1 410px; min-width:0; }
 #jt3d-project .jt-art a { border:0; background:none; text-decoration:none; }
 #jt3d-project .jt-text { flex:1 1 425px; min-width:0; }
 #jt3d-project img { display:block; box-sizing:border-box; width:100%; height:auto; margin:0; border:1px solid rgba(128,128,128,.2); border-radius:8px; box-shadow:0 5px 15px rgba(21,45,84,.12); }
 #jt3d-project h3 { margin:6px 0 14px; font-size:1.4rem; line-height:1.3; font-weight:800; letter-spacing:-.014em; }
-#jt3d-project .jt-venue { color:var(--jt-venue); font-weight:700; font-size:.82rem; letter-spacing:.08em; text-transform:uppercase; }
-#jt3d-project .jt-actions { display:flex; gap:10px; flex-wrap:wrap; margin:0 0 20px; }
-#jt3d-project .jt-actions a { display:inline-block; padding:6px 12px; border-radius:5px; border:1px solid var(--jt-line); background:var(--jt-tint); color:var(--jt-link); font-weight:650; font-size:.89rem; text-decoration:none; }
-#jt3d-project .jt-actions a:hover, #jt3d-project .jt-actions a:focus-visible { text-decoration:underline; text-underline-offset:3px; }
+#jt3d-project .jt-framework { display:block; cursor:zoom-in; }
+#jt3d-project .jt-framework img { padding:8px; background:#fff; }
 #jt3d-project p { margin:0 0 13px; font-size:.95rem; line-height:1.6; }
 #jt3d-project p:last-child { margin-bottom:0; }
 #jt3d-project .jt-caption { font-size:.82rem; line-height:1.55; opacity:.91; margin-top:12px; }
@@ -205,14 +211,17 @@ html[data-theme="dark"] #jt3d-project { --jt-link:#acd1ff; --jt-tint:#203653; --
       <img width="840" height="698" src="/images/jt3d-overview.svg" alt="Three shared change points in a synthetic tensor and the instance-specific correlation matrices for segment 2">
     </a>
     <p class="jt-caption"><strong>Joint segmentation of a synthetic tensor.</strong> In the second segment [73, 156), the correlation between the first two variables is 0.96 in A, 0.95 in B and −0.84 in C.</p>
+    <a class="jt-framework" href="/images/jt3d-framework.png" aria-label="View the full-resolution JT3D framework diagram" title="JT3D framework · View full resolution">
+      <img loading="lazy" decoding="async" width="2800" height="1227" src="/images/jt3d-framework.png" alt="JT3D framework. Joint segmentation estimates shared change points across instances. Interpretable analysis compares segment means and correlation matrices.">
+    </a>
   </div>
   <div class="jt-text">
-    <div class="jt-venue">Neurocomputing &nbsp;·&nbsp; 2026</div>
+    <div class="jt-venue project-journal">Neurocomputing &nbsp;·&nbsp; 2026</div>
     <h3 id="jt3d-heading">JT3D: Joint Temporal Segmentation for Common Pattern Discovery in 3D Tensor Time Series via Segmented Gaussian Modeling and Information-Gain</h3>
-    <div class="jt-actions">
-      <a href="https://lzz19980125.github.io/JT3D/" hreflang="en">English Website</a>
-      <a href="https://lzz19980125.github.io/JT3D/zh.html" lang="zh-CN" hreflang="zh-CN">中文网站</a>
-      <a href="https://doi.org/10.1016/j.neucom.2026.133453">Paper ↗</a>
+    <div class="project-actions jt-actions" role="group" aria-label="JT3D links">
+      <a href="https://lzz19980125.github.io/JT3D/" hreflang="en">[English Website]</a>
+      <a href="https://lzz19980125.github.io/JT3D/zh.html" lang="zh-CN" hreflang="zh-CN">[中文网站]</a>
+      <a href="https://doi.org/10.1016/j.neucom.2026.133453">[Paper]</a>
     </div>
     <p><strong>JT3D</strong> identifies shared change points in third-order tensor time series. A segmented Gaussian model assigns a common temporal partition to all instances and estimates a separate mean vector and covariance matrix for each instance within each segment.</p>
     <p>JT3D combines <strong>greedy search and local refinement</strong> to estimate change-point locations. An <strong>information gain criterion</strong> determines the number of change points. The resulting partition permits direct comparisons of mean vectors and correlation matrices across instances.</p>
