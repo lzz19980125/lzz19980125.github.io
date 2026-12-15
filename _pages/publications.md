@@ -21,7 +21,7 @@ author_profile: true
 
 - **[CJE '23]** Ling Wang, and **<u>Zezhong Li</u>**, "**Adaptive Segmentation of Multivariate Time Series with FastICA and G-G Clustering**", Tien Tzu Hsueh Pao/Acta Electronica Sinica (CJE), 2023. ([**link**](https://www.ejournal.org.cn/CN/10.12263/DZXB.20220649)).
 
-- **[AIP Adv]** Jun Wang, Xiuhua Huang, Yifeng Chen, Shun Hao, Wanjun Feng, Jiayi Wang, and **Zezhong Li (Corresponding Author)**, “**DGLNet: Dynamic-Gated Local-Global Feature Learning for Lightweight and Noise-Robust Acoustic-based Conveyor Idler Fault Diagnosis**,” AIP Advances (AIP Adv), 2026. Under Review. <span style="color:rgb(142,103,150)">**[Collaborated with CHN Energy Zhuhai Port and CCCC-FHDI Engineering Co., Ltd.]**</span>.
+- **[AIP Adv '26]** Jun Wang, Xiuhua Huang, Yifeng Chen, Shun Hao, Wanjun Feng, Jiayi Wang, and **Zezhong Li (Corresponding Author)**, “**DGLNet: Dynamic-Gated Local-Global Feature Learning for Lightweight and Noise-Robust Acoustic-based Conveyor Idler Fault Diagnosis**,” AIP Advances (AIP Adv), 2026. Under Review. <span style="color:rgb(142,103,150)">**[Collaborated with CHN Energy Zhuhai Port and CCCC-FHDI Engineering Co., Ltd.]**</span>.
 
 - **[Chaos '24]** Wei Guo, **<u>Zezhong Li</u>,** Xin-Lin Sun, Yatao Zhou, Rongshun Juan, Zhong-Ke Gao, and Juergen Kurths, “**Mesoscale eddy in-situ observation and characterization via underwater glider and complex network theory**,” Chaos, 2024. ([**link**](https://pubs.aip.org/aip/cha/article-abstract/34/11/113104/3318599/Mesoscale-eddy-in-situ-observation-and?redirectedFrom=fulltext)).
 
