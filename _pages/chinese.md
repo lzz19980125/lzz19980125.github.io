@@ -39,7 +39,7 @@ author_profile: true
 
 <span style="color:rgb(142,103,150)">**<span style="font-size: 1.0em;">&dagger;</span>**</span>= 通讯作者
 
-- **[IEEE Sens J '25]** **<u>Zezhong Li</u>,** Wei Guo, Jianpeng An, Qi Wang, Yingchun Mei, Rongshun Juan, Tianshu Wang, Yang Li, and Zhongke Gao<span style="font-size: 1.0em;">&dagger;</span>, “**AD2T: Multivariate Time Series Anomaly Detection with Association Discrepancy Dual-Decoder Transformer**,” IEEE Sensors Journal (IEEE Sens J), 2025. <span style="color:rgb(142,103,150)">**[Collaborated with Huadian Heavy industries Co. Ltd]**</span>, ([**link**](https://ieeexplore.ieee.org/document/10906418)).
+- **[IEEE Sens J '25]** **<u>Zezhong Li</u>,** Wei Guo, Jianpeng An, Qi Wang, Yingchun Mei, Rongshun Juan, Tianshu Wang, Yang Li, and Zhongke Gao<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>, “**AD2T: Multivariate Time Series Anomaly Detection with Association Discrepancy Dual-Decoder Transformer**,” IEEE Sensors Journal (IEEE Sens J), 2025. <span style="color:rgb(142,103,150)">**[Collaborated with Huadian Heavy industries Co. Ltd]**</span>, ([**link**](https://ieeexplore.ieee.org/document/10906418)).
 
 - **[NEUCOM '25]** **<u>Zezhong Li</u>,** and Ling Wang<span style="font-size: 1.0em;">&dagger;</span>, “**JT3D: Joint Temporal Segmentation for Common Pattern Discovery in 3D Tensor Time Series via Segmented Gaussian Modeling and Information-Gain**,” Neurocomputing (NEUCOM), 2026, ([**link**](https://www.sciencedirect.com/science/article/pii/S0925231226008507?via%3Dihub)), ([**Website**](https://lzz19980125.github.io/JT3D/)).
 
