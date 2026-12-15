@@ -37,7 +37,7 @@ author_profile: true
 
 *= 同等贡献
 
-<span style="color:rgb(142,103,150)">**<sup style="font-size: 1.1em;">&dagger;</sup>**</span>= 通讯作者
+<span style="color:rgb(142,103,150)">**<span style="font-size: 1.0em;">&dagger;</span>**</span>= 通讯作者
 
 - **[IEEE Sens J '25]** **<u>Zezhong Li</u>,** Wei Guo, Jianpeng An, Qi Wang, Yingchun Mei, Rongshun Juan, Tianshu Wang, Yang Li, and Zhongke Gao, “**AD2T: Multivariate Time Series Anomaly Detection with Association Discrepancy Dual-Decoder Transformer**,” IEEE Sensors Journal (IEEE Sens J), 2025. <span style="color:rgb(142,103,150)">**[Collaborated with Huadian Heavy industries Co. Ltd]**</span>, ([**link**](https://ieeexplore.ieee.org/document/10906418)).
 
@@ -51,7 +51,7 @@ author_profile: true
 
 - **[CJE '23]** Ling Wang, and **<u>Zezhong Li</u>**, "**Adaptive Segmentation of Multivariate Time Series with FastICA and G-G Clustering**", Tien Tzu Hsueh Pao/Acta Electronica Sinica (CJE), 2023. ([**link**](https://www.ejournal.org.cn/CN/10.12263/DZXB.20220649)).
 
-- **[AIP Adv '26]** Jun Wang, Xiuhua Huang, Yifeng Chen, Shun Hao, Wanjun Feng, Jiayi Wang, and **Zezhong Li** <span style="color:rgb(142,103,150)">**<sup style="font-size: 1.1em;">&dagger;</sup> (Corresponding Author)**</span>, “**DGLNet: Dynamic-Gated Local-Global Feature Learning for Lightweight and Noise-Robust Acoustic-based Conveyor Idler Fault Diagnosis**,” AIP Advances (AIP Adv), 2026. Under Review.
+- **[AIP Adv '26]** Jun Wang, Xiuhua Huang, Yifeng Chen, Shun Hao, Wanjun Feng, Jiayi Wang, and **<u>Zezhong Li</u>**<span style="color:rgb(142,103,150)">**<sup style="font-size: 1.0em;">&dagger;</sup>**</span>, “**DGLNet: Dynamic-Gated Local-Global Feature Learning for Lightweight and Noise-Robust Acoustic-based Conveyor Idler Fault Diagnosis**,” AIP Advances (AIP Adv), 2026. Under Review.
 
 - **[Chaos '24]** Wei Guo, **<u>Zezhong Li</u>,** Xin-Lin Sun, Yatao Zhou, Rongshun Juan, Zhong-Ke Gao, and Juergen Kurths, “**Mesoscale eddy in-situ observation and characterization via underwater glider and complex network theory**,” Chaos, 2024. ([**link**](https://pubs.aip.org/aip/cha/article-abstract/34/11/113104/3318599/Mesoscale-eddy-in-situ-observation-and?redirectedFrom=fulltext)).
 
