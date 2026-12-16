@@ -53,6 +53,8 @@ author_profile: true
 
 - **[AIP Adv '26]** Jun Wang, Xiuhua Huang, Yifeng Chen, Shun Hao, Wanjun Feng, Jiayi Wang, and **<u>Zezhong Li</u>** <span style="color:rgb(142,103,150)">**<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>**</span>, “**DGLNet: Dynamic-Gated Local-Global Feature Learning for Lightweight and Noise-Robust Acoustic-based Conveyor Idler Fault Diagnosis**,” AIP Advances (AIP Adv), 2026. Under Review.
 
+- **[Sensors ‘26]** Meng Wu, Hongye Geng, Shun Hao, Yifeng Chen, Wanjun Feng, Jiayi Wang, and **<u>Zezhong Li</u>** <span style="color:rgb(142,103,150)">**<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>**</span>, “**DPNet: Dual-Branch Period-Aware Learning for Noise-Robust Rotating Machinery Fault Diagnosis from Acoustic Signals**,” Sensors, 2026. Under Review.
+
 - **[Chaos '24]** Wei Guo, **<u>Zezhong Li</u>,** Xin-Lin Sun, Yatao Zhou, Rongshun Juan, Zhong-Ke Gao<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>, and Juergen Kurths, “**Mesoscale eddy in-situ observation and characterization via underwater glider and complex network theory**,” Chaos, 2024. ([**link**](https://pubs.aip.org/aip/cha/article-abstract/34/11/113104/3318599/Mesoscale-eddy-in-situ-observation-and?redirectedFrom=fulltext)).
 
 - **[KBS '26]** Ling Wang<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>, Qinchun Xu, **<u>Zezhong Li</u>,** “**STANAP: Spatiotemporal Adaptive Neighborhood-Aware Prediction with Multimodal Evolution**,” Knowledge-Based Systems (KBS), 2026. ([**link**](https://www.sciencedirect.com/science/article/pii/S0950705126010725?via%3Dihub)).
