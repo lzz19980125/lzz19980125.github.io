@@ -87,7 +87,7 @@ author_profile: true
 
 - **[NEUCOM '26]** Shuaikun Shi, Shoufu Liu, Rongshun Juan, **<u>Zezhong Li</u>**, Leihao Du, Chongzhang Wang, Qi Wang, and Zhongke Gao<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>, "**A Balanced Dual-Horizon CrossQ Framework for Wind-Robust Hierarchical UAV Power-Line Inspection in Mountainous Terrain**", Neurocomputing (NEUCOM), 2026, Revise.
 
-- **[CMPB '26]** Wanjun Feng, Chao Ma, ZhiKang Ma, Jianpeng An, Huazhen Chen, **<u>Zezhong Li</u>**, Jianchang Zhao, and Zhongke Gao<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>, "**3D Gaussian Splatting with Geometry Guided Densification for Endoscopic Reconstruction**", Computer Methods and Programs in Biomedicine (CMPB), 2026, Accept.
+- **[CMPB '26]** Wanjun Feng, Chao Ma, ZhiKang Ma, Jianpeng An, Huazhen Chen, **<u>Zezhong Li</u>**, Jianchang Zhao, and Zhongke Gao<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>, "**3D Gaussian Splatting with Geometry Guided Densification for Endoscopic Reconstruction**", Computer Methods and Programs in Biomedicine (CMPB), 2026, ([**link**](https://www.sciencedirect.com/science/article/abs/pii/S0169260726005018?via%3Dihub)).
 
 - **[IEEE Sens J '26]** Zhiqiang Zhao, Chen Hanqing, Bang Zhou, **<u>Zezhong Li</u>**, and Zhongke Gao<span style="font-size: 1.0em; vertical-align: 0.3em;">&dagger;</span>, "**MSADNet: A Multi-Scale Attention-Depthwise Network for oil–water Flow Measurement Using Directional Antenna Microwave Sensing**", IEEE Sensors Journal (IEEE Sens J), ([**link**](https://ieeexplore.ieee.org/document/11735315)).
 
